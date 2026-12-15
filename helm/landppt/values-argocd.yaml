@@ -11,16 +11,16 @@ fullnameOverride: landppt
 image:
   # Initial value keeps the current in-cluster local image working.
   # GitHub Actions will update this to ghcr.io/<owner>/landppt on the next source change.
-  repository: "ghcr.io/sligter/landppt"
-  tag: "git-e02fba7ba658b3886d52b5819321b5bb54c709b4"
+  repository: "ghcr.io/wushanru/landppt"
+  tag: "git-840346561409351da8afbef9b293c558cd20bf9f"
   pullPolicy: "IfNotPresent"
 
 pptxRenderer:
   enabled: true
   image:
-    repository: "ghcr.io/sligter/landppt-pptx-renderer"
+    repository: "ghcr.io/wushanru/landppt-pptx-renderer"
     # Bootstrap until CI publishes the first renderer and pins both git tags.
-    tag: "git-e02fba7ba658b3886d52b5819321b5bb54c709b4"
+    tag: "git-840346561409351da8afbef9b293c558cd20bf9f"
     pullPolicy: "IfNotPresent"
   spool:
     # This cluster uses single-node local-path storage.
